@@ -1,0 +1,28 @@
+# Project Notes: Clean, Refine, and Visualize Data with IBM Watson Studio
+
+## 1. Overview & Tooling
+* **Environment:** IBM Watson Studio (Integrated Development Environment)
+* **Core Tool:** Data Refinery Tool
+* **Key Functionalities:** Data cleaning, shaping, refining, and visualization
+
+---
+
+## 2. Business Problem & Objective
+* **Pain Point:** Financial losses caused by fraudulent auto insurance claims.
+* **Goal:** Detect suspicious activity and predict fraud to drastically reduce claim-related losses.
+
+---
+
+## 3. Dataset Profile
+* **Type:** Fictitious auto insurance claims dataset
+* **Dimensions:** 975 rows × 38 columns
+
+---
+
+## 4. End-to-End Workflow & Pipeline
+1. **Provisioning:** Configured and provisioned the IBM Watson Studio service instance.
+2. **Project Setup:** Created a centralized workspace for the data science project.
+3. **Data Ingestion:** Imported raw auto insurance claim records (`.csv`).
+4. **Data Cleaning:** Profiled features and removed irrelevant or non-predictive identifier columns.
+5. **Data Refinement:** Engineered new conditional flags and transformed boolean data types to numeric values.
+6. **Data Visualization:** Built targeted visual charts to validate the business sponsor's hypothesis and extract actionable insights.
