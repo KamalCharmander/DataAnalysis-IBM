@@ -1,0 +1,11 @@
+Tool,Purpose
+SQL,"SQL, or Structured Query Language, is a special-purpose programming language for managing data held in relational database management systems."
+Microsoft Excel,A simple but powerful spreadsheet tool for data collection and analysis.
+Python,Initially designed as an object-oriented programming (OOP) language for software and web development and later enhanced for data science.
+R,"A programming language for statistical modeling, data visualization, and analysis."
+SAS,"A statistical software suite widely used for Business Intelligence (BI), data management, and predictive analysis."
+Microsoft Power BI,"A Microsoft business analytics solution that is available in three versions: Desktop, Pro, and Premium."
+Tableau,"A BI tool developed for data analysts to visualize, analyze, and understand data."
+Apache Spark,"An integrated analytics engine for big data processing, designed for developers, researchers, and data scientists."
+Google Analytics,A web analytics service that tracks and reports website traffic.
+IBM Watson Studio,"An interactive development environment (IDE) that provides access to tools to analyze and visualize data, to cleanse and shape data, to ingest streaming data, or to create and train machine learning models."
